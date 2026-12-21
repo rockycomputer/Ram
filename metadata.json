@@ -1,0 +1,6 @@
+{
+  "name": "Jwalipuram Samradh Mahila Kisan Producer Company Limited",
+  "description": "Women-owned Farmer Producer Company in Niwas, Mandla aggregating Sharbati wheat, indigenous Kodo-Kutki millets, and pulses with transparent farm-gate pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
